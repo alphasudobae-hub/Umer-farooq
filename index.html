@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PTA WiFi | Fast, Reliable Internet</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --brand:#0b6bcb; --brand-dark:#084f97; --text:#0f172a; --muted:#475569; --bg:#f8fafc; --card:#ffffff; --ok:#059669; }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--text)}
+    .container{max-width:1120px;margin:0 auto;padding:0 20px}
+    header{position:sticky;top:0;background:#fff;border-bottom:1px solid #e2e8f0;z-index:20}
+    .nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
+    .logo{font-weight:800;color:var(--brand);font-size:1.2rem}
+    .btn{display:inline-block;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:600}
+    .btn-primary{background:var(--brand);color:#fff}
+    .btn-primary:hover{background:var(--brand-dark)}
+    .hero{padding:72px 0;background:linear-gradient(130deg,#e0efff,#ffffff)}
+    .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+    h1{font-size:clamp(2rem,4vw,3.2rem);line-height:1.1;margin:0 0 18px}
+    p{color:var(--muted);font-size:1.02rem;line-height:1.65}
+    .badges{display:flex;gap:14px;flex-wrap:wrap;margin-top:22px}
+    .badge{background:#fff;border:1px solid #dbeafe;color:#1d4ed8;padding:8px 12px;border-radius:999px;font-size:.88rem;font-weight:600}
+    .panel{background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:22px;box-shadow:0 12px 28px rgba(15,23,42,.07)}
+    .signal{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:12px}
+    .stat{background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:14px}
+    .stat strong{display:block;font-size:1.2rem;color:#0b1324}
+    section{padding:64px 0}
+    .section-title{text-align:center;margin:0 0 8px;font-size:2rem}
+    .section-sub{text-align:center;max-width:720px;margin:0 auto 34px}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:var(--card);border:1px solid #e2e8f0;border-radius:14px;padding:20px}
+    .card h3{margin:0 0 10px}
+    .price{font-size:2rem;font-weight:800;color:var(--brand)}
+    .trust-list{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;max-width:800px;margin:0 auto}
+    .trust-item{background:#fff;border:1px solid #d1fae5;padding:14px;border-radius:12px;color:#065f46}
+    .trust-item::before{content:'✔ ';color:var(--ok);font-weight:700}
+    .cta{background:#0f172a;color:#fff;border-radius:20px;padding:34px;text-align:center}
+    footer{padding:28px 0;color:#64748b;text-align:center}
+    @media(max-width:860px){
+      .hero-grid,.cards,.trust-list{grid-template-columns:1fr}
+      .hero{padding:56px 0}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="logo">PTA WiFi</div>
+      <a href="#contact" class="btn btn-primary">Get Connected</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1>Trusted High-Speed Internet for Homes & Small Businesses</h1>
+          <p>PTA WiFi delivers dependable, secure, and affordable internet service with transparent pricing and responsive local support. Core service remains simple: fast WiFi installation and stable connectivity where you need it most.</p>
+          <div class="badges">
+            <span class="badge">24/7 Uptime Monitoring</span>
+            <span class="badge">No Hidden Charges</span>
+            <span class="badge">Secure Network Setup</span>
+          </div>
+        </div>
+        <aside class="panel">
+          <h3>Connection Overview</h3>
+          <p>Professional setup with enterprise-grade routing and optimized whole-home coverage.</p>
+          <div class="signal">
+            <div class="stat"><strong>99.9%</strong> Network Availability</div>
+            <div class="stat"><strong>&lt;20ms</strong> Typical Local Latency</div>
+            <div class="stat"><strong>Same Day</strong> Installation Slots</div>
+            <div class="stat"><strong>24/7</strong> Customer Support</div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2 class="section-title">Simple Plans. Strong Performance.</h2>
+        <p class="section-sub">Choose the internet package that fits your use case. All plans include secure router setup and service-level support.</p>
+        <div class="cards">
+          <article class="card">
+            <h3>Starter</h3>
+            <div class="price">$29/mo</div>
+            <p>For light browsing, social media, and online classes.</p>
+          </article>
+          <article class="card">
+            <h3>Family</h3>
+            <div class="price">$49/mo</div>
+            <p>Great for HD streaming, video calls, and multiple devices.</p>
+          </article>
+          <article class="card">
+            <h3>Pro</h3>
+            <div class="price">$79/mo</div>
+            <p>Best for remote work, gaming, 4K streaming, and offices.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2 class="section-title">Why People Trust PTA WiFi</h2>
+        <p class="section-sub">Designed to look credible and feel reliable: clear policies, secure systems, and visible customer care.</p>
+        <div class="trust-list">
+          <div class="trust-item">Transparent billing and clear plan terms</div>
+          <div class="trust-item">Professional installation by verified technicians</div>
+          <div class="trust-item">Encrypted WiFi configuration for safer browsing</div>
+          <div class="trust-item">Fast response support team through call or WhatsApp</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="cta">
+          <h2>Need Internet Installed This Week?</h2>
+          <p>Contact PTA WiFi and our team will confirm coverage, recommend a plan, and book your installation.</p>
+          <a class="btn btn-primary" href="mailto:support@ptawifi.com">support@ptawifi.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© 2026 PTA WiFi. Reliable internet service with trusted support.</div>
+  </footer>
+</body>
+</html>
